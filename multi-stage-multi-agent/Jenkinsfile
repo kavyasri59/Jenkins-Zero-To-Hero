@@ -19,3 +19,15 @@ pipeline {
     }
   }
 }
+
+stage('Python') {
+    agent {
+        docker {
+            image 'python:3.12-slim'
+        }
+    }
+    steps {
+        sh 'python3 --version'
+    }
+}
+
